@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>FFFFFF</corfondo>
+        <corbanda>ffffff</corbanda>
+        <cornavega>ffffff</cornavega>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Ba'alche'ob</titulo>
+        <autor>Ángel Cohuo Canché</autor>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="new-notification-7-210334.mp3" modo="1" >MA'ALOB</correcto>
+        <incorrecto son="" modo="1" >MA' MA'ALOBI'</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>2</tipo>
+              <imaxe posx="199" posy="1">01_Angel_Cohuo.jpg</imaxe>
+        </paxina>
+        <paxina id="2" >
+              <tipo>39</tipo>
+            <nonpasar atras="1" >0</nonpasar>
+              <cabeceira>BA&apos;ALCHE&apos;OB YAAN TIN WOTOCH</cabeceira>
+              <son auto="1">1_-_Track_1.mp3</son>
+              <modo>1</modo>
+            <parellas imaxe="gato-e1556582412929.jpg" texto="">check_list_(1)234523.jpg</parellas>
+              <parellas imaxe="check_list_(3).jpg" texto="">images.jpg</parellas>
+              <parellas imaxe="check_list_(1).png" texto="">images_(2).jpg</parellas>
+              <parellas imaxe="un-perro-de-raza-labrador.jpeg" texto="">check_list_(2).jpg</parellas>
+              <parellas imaxe="check_list_(4).jpg" texto="">250px-Male_north_american_turkey_supersaturated.jpg</parellas>
+              <parellas imaxe="images_(1).jpg" texto="">check_list.png</parellas>
+              <cfondo>FFFFFF</cfondo>
+              <ctapa>8080FF</ctapa>
+              <tempo>60</tempo>
+        </paxina>
+    </libro>
+</lim>
